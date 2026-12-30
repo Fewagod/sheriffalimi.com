@@ -18,6 +18,8 @@ content:
       - name: intro
         label: Intro
         type: rich-text
+        options:
+          format: html
       - name: now
         label: '"Now" items'
         description: One line each. Work entries marked "Now" are added after these automatically.
@@ -48,8 +50,10 @@ content:
     view:
       fields: [title, date]
       primary: title
-      sort: date
-      order: desc
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
     fields:
       - name: title
         label: Title
